@@ -18,9 +18,6 @@ const [misses, setMisses] = useState(0);
 const [matchedCards, setMatchedCards] = useState([]);
 const gamesPlayed = Number(localStorage.getItem("gamesPlayed")) || 0;
 
-const accuracy =
-  attempts === 0 ? 0 : Math.round((matches / attempts) * 100);
-
 const [gameWon, setGameWon] = useState(false);
 
 const [searchParams] = useSearchParams();
