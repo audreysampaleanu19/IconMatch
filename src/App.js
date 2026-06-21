@@ -1,5 +1,5 @@
 import { Nav, Container, Navbar as BootstrapNavbar } from "react-bootstrap";
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useState, useEffect, useRef } from "react";
 
 import "./App.css";
